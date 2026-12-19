@@ -1,5 +1,6 @@
 title: exotol
-description: Visual courses on mathematics and machine learning
+description: ML tech lead, Head of AI — agentic platforms, LLM inference
+description_ru: ML-техлид, руководитель ИИ — агентные платформы, инференс LLM
 author: exotol
 url: https://exotol.github.io
 lang: en
@@ -21,3 +22,7 @@ defaults:
     values: { lang: en }
   - scope: { path: "ru" }
     values: { lang: ru }
+
+# даты без названий месяцев, чтобы не было английских месяцев на ru-страницах
+minima:
+  date_format: "%Y-%m-%d"
