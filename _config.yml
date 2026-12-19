@@ -1,0 +1,23 @@
+title: exotol
+description: Visual courses on mathematics and machine learning
+author: exotol
+url: https://exotol.github.io
+lang: en
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# иконки соцсетей в подвале (minima)
+github_username: exotol
+# twitter_username:
+linkedin_username: artem-bardakov
+
+# язык: всё в корне — en (по умолчанию), всё в ru/ — ru.
+# Пункты меню — страницы с `nav: <порядок>`, меню показывает страницы своего языка.
+# Переводы одной страницы/поста связаны общим `ref`, по нему работает переключатель EN/RU.
+defaults:
+  - scope: { path: "" }
+    values: { lang: en }
+  - scope: { path: "ru" }
+    values: { lang: ru }
