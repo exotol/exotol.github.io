@@ -9,3 +9,5 @@ nav: 1
 
 Интерактивный конспект курса MIT OpenCourseWare 18.01 (Fall 2006).
 Опубликована часть 1 «Дифференцирование», остальные части скоро.
+
+Исходники: [github.com/exotol/mit-calculus-visual-course](https://github.com/exotol/mit-calculus-visual-course) — ⭐ поможет курсу.
